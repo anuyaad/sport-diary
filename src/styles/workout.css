@@ -1,0 +1,22 @@
+.workout {
+  max-width: 500px;
+  margin: 30px auto;
+}
+
+.form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.form input {
+  padding: 6px;
+}
+
+.form button {
+  padding: 6px 10px;
+}
+
+ul {
+  list-style: none;
+}

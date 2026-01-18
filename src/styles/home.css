@@ -1,0 +1,11 @@
+.home {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.menu a {
+  display: block;
+  margin: 10px;
+  color: #1976d2;
+  text-decoration: none;
+}

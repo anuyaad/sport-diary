@@ -1,0 +1,26 @@
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+header nav a {
+  margin-right: 16px;
+}
+
+header nav button {
+  padding: 6px 10px;
+}
